@@ -5,7 +5,8 @@ import os
 # --- VERİTABANI BAĞLANTI AYARLARI ---
 SQLALCHEMY_DATABASE_URL = os.environ.get(
     "DATABASE_URL",
-    "postgresql://postgres:1234@localhost:5432/DentexDB"
+    # Yalnızca yerel geliştirme varsayılanı; gerçek değer .env dosyasından okunur.
+    "postgresql+psycopg2://postgres:postgres@localhost:5432/DentexDB"
 )
 
 # Engine: Veritabanı ile konuşan ana motor

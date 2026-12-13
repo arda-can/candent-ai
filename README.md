@@ -4,6 +4,21 @@
 
 Candent AI, diş hekimlerinin panoramik röntgen görüntülerini yapay zeka ile analiz etmesini sağlayan uçtan uca bir SaaS platformudur. Sistem; web uygulaması, mobil uygulama, REST API backend ve YOLO tabanlı AI engine olmak üzere 4 ana bileşenden oluşur.
 
+![Analiz sonucu: FDI diş numaralandırma ve patoloji tespitleri](docs/ekranlar/02-analiz-sonucu.png)
+
+| Hekim paneli | Hasta listesi |
+|---|---|
+| ![Panel](docs/ekranlar/03-panel.png) | ![Hastalar](docs/ekranlar/04-hastalar.png) |
+
+<details>
+<summary>Tanıtım sayfası</summary>
+
+![Tanıtım sayfası](docs/ekranlar/01-landing.png)
+
+</details>
+
+> Ekran görüntülerindeki hasta adları ve hesap tamamen kurgusaldır. Röntgen görüntüsü herkese açık, anonimleştirilmiş [DENTEX](https://huggingface.co/datasets/ibrahimhamamci/DENTEX) veri setinden alınmıştır (`train_507`).
+
 **Tespit Edilen Hastalıklar:**
 - Çürük (Caries)
 - Derin Çürük (Deep Caries)
