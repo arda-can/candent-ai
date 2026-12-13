@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AI model outputs (runtime generated)
+Yolo/results/
+Web/api-example/results/
+Web/api-example/uploads/
+
+# Ek
+.venv/
+venv/
+*.log
+Mobil/.expo/
+.pytest_cache/

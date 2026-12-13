@@ -1,0 +1,9 @@
+{
+  "include": ["."],
+  "pythonPath": ".",
+  "pythonPlatform": "Windows",
+  "typeCheckingMode": "basic",
+  "extraPaths": [
+    "../Web/api-example"
+  ]
+}
