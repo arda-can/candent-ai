@@ -264,9 +264,13 @@ export default function PatientsPage() {
                         <td className="px-6 py-4">
                           {(() => {
                             const count = patient.last_analysis_findings || 0;
+                            const hasAnalysis = (patient.analysis_count ?? 0) > 0;
                             let badgeClass = 'bg-green-100 text-green-700';
                             let badgeText = 'Temiz';
-                            if (count >= 4) {
+                            if (!hasAnalysis) {
+                              badgeClass = 'bg-slate-100 text-slate-500';
+                              badgeText = 'Analiz yok';
+                            } else if (count >= 4) {
                               badgeClass = 'bg-red-100 text-red-700';
                               badgeText = `${count} Bulgu`;
                             } else if (count >= 1) {
@@ -281,10 +285,17 @@ export default function PatientsPage() {
                           })()}
                         </td>
                         <td className="px-6 py-4">
-                          <span className="inline-flex items-center gap-1 text-green-600 text-sm font-medium">
-                            <span className="w-2 h-2 bg-green-500 rounded-full"></span>
-                            Tamamlandı
-                          </span>
+                          {(patient.analysis_count ?? 0) > 0 ? (
+                            <span className="inline-flex items-center gap-1 text-green-600 text-sm font-medium">
+                              <span className="w-2 h-2 bg-green-500 rounded-full"></span>
+                              Tamamlandı
+                            </span>
+                          ) : (
+                            <span className="inline-flex items-center gap-1 text-slate-500 text-sm font-medium">
+                              <span className="w-2 h-2 bg-slate-400 rounded-full"></span>
+                              Bekliyor
+                            </span>
+                          )}
                         </td>
                         <td className="px-6 py-4 text-right">
                           <div className="flex items-center justify-end gap-2">
